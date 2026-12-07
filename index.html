@@ -41,24 +41,72 @@
     <main>
       <section class="product-section page-width" aria-labelledby="product-title">
         <div class="product-gallery">
-          <div class="product-render-slot" role="img" aria-label="향수병과 산 모양 석고 제품 렌더링 이미지 자리">
-            <span class="slot-index">PRODUCT IMAGE</span>
-            <span class="slot-title">제품 렌더링 이미지 자리</span>
-            <span class="slot-caption">향수병과 산 모양 석고 오브제</span>
-          </div>
-          <div class="render-thumbnails" aria-label="추가 제품 이미지 자리">
-            <div class="render-thumb" role="img" aria-label="향수병 이미지 자리">
-              <span>향수병 이미지</span>
-            </div>
-            <div class="render-thumb" role="img" aria-label="산 모양 석고 이미지 자리">
-              <span>석고 오브제 이미지</span>
-            </div>
-            <div class="render-thumb" role="img" aria-label="제품 패키지 이미지 자리">
-              <span>패키지 이미지</span>
-            </div>
-            <div class="render-thumb" role="img" aria-label="제품 연출 이미지 자리">
-              <span>연출 이미지</span>
-            </div>
+          <figure class="product-render-slot">
+            <img
+              id="product-main-image"
+              src="assets/fragrance-frost-pine.jpg"
+              alt="FROST PINE 향수병과 단상자 패키지 렌더링"
+              width="1230"
+              height="768"
+              fetchpriority="high"
+            />
+          </figure>
+          <div class="render-thumbnails" role="group" aria-label="향별 제품 이미지 선택">
+            <button
+              class="render-thumb"
+              type="button"
+              data-scent="frost-pine"
+              data-image="assets/fragrance-frost-pine.jpg"
+              data-alt="FROST PINE 향수병과 단상자 패키지 렌더링"
+              aria-label="FROST PINE 이미지 보기"
+              aria-pressed="true"
+            >
+              <img src="assets/fragrance-frost-pine.jpg" alt="" width="1230" height="768" />
+            </button>
+            <button
+              class="render-thumb"
+              type="button"
+              data-scent="verdant"
+              data-image="assets/fragrance-verdant.jpg"
+              data-alt="VERDANT 향수병과 단상자 패키지 렌더링"
+              aria-label="VERDANT 이미지 보기"
+              aria-pressed="false"
+            >
+              <img src="assets/fragrance-verdant.jpg" alt="" width="1230" height="768" loading="lazy" />
+            </button>
+            <button
+              class="render-thumb"
+              type="button"
+              data-scent="spiced-root"
+              data-image="assets/fragrance-spiced-root.jpg"
+              data-alt="SPICED ROOT 향수병과 단상자 패키지 렌더링"
+              aria-label="SPICED ROOT 이미지 보기"
+              aria-pressed="false"
+            >
+              <img src="assets/fragrance-spiced-root.jpg" alt="" width="1230" height="768" loading="lazy" />
+            </button>
+            <button
+              class="render-thumb"
+              type="button"
+              data-scent="salt-veil"
+              data-image="assets/fragrance-salt-veil.jpg"
+              data-alt="SALT VEIL 향수병과 단상자 패키지 렌더링"
+              aria-label="SALT VEIL 이미지 보기"
+              aria-pressed="false"
+            >
+              <img src="assets/fragrance-salt-veil.jpg" alt="" width="1230" height="768" loading="lazy" />
+            </button>
+            <button
+              class="render-thumb"
+              type="button"
+              data-scent="citron-bloom"
+              data-image="assets/fragrance-citron-bloom.jpg"
+              data-alt="CITRON BLOOM 향수병과 단상자 패키지 렌더링"
+              aria-label="CITRON BLOOM 이미지 보기"
+              aria-pressed="false"
+            >
+              <img src="assets/fragrance-citron-bloom.jpg" alt="" width="1230" height="768" loading="lazy" />
+            </button>
           </div>
         </div>
 
@@ -215,28 +263,27 @@
         </div>
       </section>
 
-      <section class="bottle-renders-section page-width" aria-label="공병 렌더링 이미지 자리">
+      <section class="bottle-renders-section page-width" aria-labelledby="renders-title">
+        <div class="section-heading">
+          <h2 id="renders-title">향마다 달라지는 패키지</h2>
+          <p>다섯 가지 향을 담은 공병과 패키지 렌더링을 살펴보세요</p>
+        </div>
         <div class="bottle-render-grid">
-          <div class="bottle-render-slot" role="img" aria-label="공병 렌더링 이미지 자리 1">
-            <span class="slot-index">BOTTLE RENDER</span>
-            <span class="slot-caption">공병 이미지 자리</span>
-          </div>
-          <div class="bottle-render-slot" role="img" aria-label="공병 렌더링 이미지 자리 2">
-            <span class="slot-index">BOTTLE RENDER</span>
-            <span class="slot-caption">공병 이미지 자리</span>
-          </div>
-          <div class="bottle-render-slot" role="img" aria-label="공병 렌더링 이미지 자리 3">
-            <span class="slot-index">BOTTLE RENDER</span>
-            <span class="slot-caption">공병 이미지 자리</span>
-          </div>
-          <div class="bottle-render-slot" role="img" aria-label="공병 렌더링 이미지 자리 4">
-            <span class="slot-index">BOTTLE RENDER</span>
-            <span class="slot-caption">공병 이미지 자리</span>
-          </div>
-          <div class="bottle-render-slot" role="img" aria-label="공병 렌더링 이미지 자리 5">
-            <span class="slot-index">BOTTLE RENDER</span>
-            <span class="slot-caption">공병 이미지 자리</span>
-          </div>
+          <figure class="bottle-render-slot">
+            <img src="assets/collection-wide-dark.jpg" alt="어두운 배경에 놓인 CITRON BLOOM 향수와 패키지" width="1230" height="768" loading="lazy" />
+          </figure>
+          <figure class="bottle-render-slot">
+            <img src="assets/collection-angle-01.jpg" alt="FROST PINE 향수와 패키지 구성" width="1230" height="768" loading="lazy" />
+          </figure>
+          <figure class="bottle-render-slot">
+            <img src="assets/collection-angle-02.jpg" alt="VERDANT 향수와 패키지 구성" width="1230" height="768" loading="lazy" />
+          </figure>
+          <figure class="bottle-render-slot">
+            <img src="assets/collection-angle-03.jpg" alt="SPICED ROOT 향수와 패키지 구성" width="1230" height="768" loading="lazy" />
+          </figure>
+          <figure class="bottle-render-slot">
+            <img src="assets/collection-angle-04.jpg" alt="SALT VEIL 향수와 패키지 구성" width="1230" height="768" loading="lazy" />
+          </figure>
         </div>
       </section>
 
@@ -246,11 +293,9 @@
             <h2 id="object-title">산의 형태를 담은<br />석고 발향체</h2>
             <p>석고 표면에 향을 한 방울 떨어뜨리면, 향이 천천히 주변 공간으로 <span class="nowrap">퍼집니다</span></p>
           </div>
-          <div class="object-render-slot" role="img" aria-label="산 모양 석고 오브제 렌더링 이미지 자리">
-            <span class="slot-index">OBJECT RENDER</span>
-            <span class="slot-title">산 모양 석고 렌더링 자리</span>
-            <span class="slot-caption">제품 이미지 추가 예정</span>
-          </div>
+          <figure class="object-render-slot">
+            <img src="assets/collection-overview.jpg" alt="다섯 향의 패키지와 향수병을 함께 배치한 컬렉션 이미지" width="1230" height="768" loading="lazy" />
+          </figure>
         </div>
       </section>
 

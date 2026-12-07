@@ -221,70 +221,53 @@ summary:focus-visible {
   text-align: center;
 }
 
-.product-render-slot::before,
-.object-render-slot::before {
-  position: absolute;
-  width: 78%;
-  aspect-ratio: 1.2 / 1;
-  border-radius: 50%;
-  background: radial-gradient(
-    ellipse,
-    rgb(126 130 113 / 42%) 0%,
-    rgb(126 130 113 / 22%) 34%,
-    rgb(126 130 113 / 8%) 57%,
-    transparent 74%
-  );
-  content: "";
-  filter: blur(24px);
-  pointer-events: none;
-}
-
-.product-render-slot > span,
-.object-render-slot > span {
-  position: relative;
-  z-index: 1;
-}
-
 .product-render-slot {
-  min-height: 540px;
-  aspect-ratio: 1 / 1;
-  gap: 7px;
+  margin: 0;
+  aspect-ratio: 1.6 / 1;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--surface);
 }
 
-.slot-index {
-  color: var(--muted);
-  font-size: 9px;
-  letter-spacing: 0.18em;
-}
-
-.slot-title {
-  font-size: 16px;
-  font-weight: 500;
-  letter-spacing: -0.03em;
-}
-
-.slot-caption {
-  color: var(--muted);
-  font-size: 11px;
+.product-render-slot img,
+.object-render-slot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .render-thumbnails {
   margin-top: 12px;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 10px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
 }
 
 .render-thumb {
-  min-height: 102px;
-  padding: 8px;
-  display: grid;
-  place-items: center;
+  min-width: 0;
+  padding: 0;
+  aspect-ratio: 1.6 / 1;
+  overflow: hidden;
   border: 1px solid var(--line);
   background: var(--surface-strong);
-  color: var(--muted);
-  text-align: center;
-  font-size: 10px;
+  cursor: pointer;
+  transition: border-color 180ms ease, opacity 180ms ease;
+}
+
+.render-thumb[aria-pressed="true"] {
+  border: 2px solid var(--accent);
+}
+
+.render-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.render-thumb:hover {
+  opacity: 0.8;
 }
 
 .purchase-panel {
@@ -666,25 +649,33 @@ summary:focus-visible {
 }
 
 .bottle-renders-section {
-  padding-block: 0 88px;
+  padding-block: 24px 88px;
 }
 
 .bottle-render-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
 }
 
 .bottle-render-slot {
-  aspect-ratio: 4 / 5;
-  display: grid;
-  align-content: center;
-  justify-items: center;
-  gap: 8px;
+  min-width: 0;
+  margin: 0;
+  aspect-ratio: 1.6 / 1;
+  overflow: hidden;
   border: 1px solid var(--line);
   background: var(--surface);
-  color: var(--muted);
-  text-align: center;
+}
+
+.bottle-render-slot:first-child {
+  grid-column: 1 / -1;
+}
+
+.bottle-render-slot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .object-section {
@@ -717,9 +708,12 @@ summary:focus-visible {
 }
 
 .object-render-slot {
-  min-height: 430px;
-  aspect-ratio: 1.15 / 1;
-  gap: 7px;
+  min-width: 0;
+  margin: 0;
+  aspect-ratio: 1.6 / 1;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--page);
 }
 
 .site-footer {
@@ -775,11 +769,6 @@ summary:focus-visible {
     padding-bottom: 78px;
   }
 
-  .product-render-slot {
-    min-height: 0;
-    aspect-ratio: 1.15 / 1;
-  }
-
   .purchase-panel {
     position: static;
     max-width: 620px;
@@ -797,18 +786,8 @@ summary:focus-visible {
   }
 
   .bottle-render-grid {
-    grid-auto-columns: minmax(190px, 24vw);
-    grid-auto-flow: column;
-    grid-template-columns: none;
+    grid-template-columns: 1fr;
     gap: 14px;
-    overflow-x: auto;
-    padding-bottom: 12px;
-    scroll-snap-type: x mandatory;
-  }
-
-  .bottle-render-slot {
-    min-width: 0;
-    scroll-snap-align: start;
   }
 
   .scent-card {
@@ -866,19 +845,9 @@ summary:focus-visible {
     padding-bottom: 68px;
   }
 
-  .product-render-slot {
-    aspect-ratio: 0.96 / 1;
-  }
-
   .render-thumbnails {
-    gap: 6px;
+    gap: 5px;
     margin-top: 7px;
-  }
-
-  .render-thumb {
-    min-height: 66px;
-    padding: 4px;
-    font-size: 8px;
   }
 
   .purchase-panel h1 {
@@ -939,12 +908,6 @@ summary:focus-visible {
 
   .object-section {
     padding: 66px 0;
-  }
-
-  .object-render-slot {
-    width: 100%;
-    min-height: 0;
-    aspect-ratio: 1 / 1;
   }
 
 }
