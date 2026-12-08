@@ -82,7 +82,7 @@ summary:focus-visible {
   position: relative;
   z-index: 1;
   min-height: 76px;
-  padding: 8px 16px;
+  padding: 8px clamp(28px, 3.8vw, 52px);
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
@@ -110,13 +110,13 @@ summary:focus-visible {
 
 .header-landscape-left::after {
   background:
-    linear-gradient(to right, var(--page), transparent 12%, transparent 72%, var(--page)),
+    linear-gradient(to right, var(--page), transparent 24%, transparent 72%, var(--page)),
     rgb(88 100 81 / 8%);
 }
 
 .header-landscape-right::after {
   background:
-    linear-gradient(to left, var(--page), transparent 12%, transparent 72%, var(--page)),
+    linear-gradient(to left, var(--page), transparent 24%, transparent 72%, var(--page)),
     rgb(88 100 81 / 8%);
 }
 
@@ -870,7 +870,7 @@ summary:focus-visible {
 
   .site-header {
     min-height: 68px;
-    padding-inline: 12px;
+    padding-inline: 24px;
     grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   }
 
@@ -940,7 +940,7 @@ summary:focus-visible {
 
   .site-header {
     min-height: 62px;
-    padding-inline: 10px;
+    padding-inline: 16px;
   }
 
   .header-landscape {
