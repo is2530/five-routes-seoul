@@ -1,3 +1,15 @@
+@font-face {
+  font-family: "HY견고딕";
+  src:
+    url("assets/fonts/HYGothic-Extra.ttf") format("truetype"),
+    local("HY견고딕"),
+    local("HYGothic-Extra"),
+    local("H2gtrE");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
   --page: #f8f8f4;
@@ -824,6 +836,21 @@ summary:focus-visible {
   color: var(--muted);
   font-size: 9px;
   font-weight: 600;
+}
+
+.wordmark,
+.breadcrumb,
+.product-category,
+#product-title,
+.scent-option:not(:first-child),
+#scent-picker-value[lang="en"],
+.english-text,
+[lang="en"],
+.section-label,
+.scent-title-row h3,
+.fragrance-notes span,
+.footer-content small {
+  font-family: "HY견고딕", "HYGothic-Extra", "Noto Sans KR", sans-serif;
 }
 
 @media (max-width: 920px) {
