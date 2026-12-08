@@ -56,6 +56,7 @@ function selectFragrance(value) {
 
 function syncScentPicker() {
   scentPickerValue.textContent = scentSelect.options[scentSelect.selectedIndex].textContent;
+  scentPickerValue.lang = scentSelect.selectedIndex === 0 ? "ko" : "en";
   scentPickerOptions.forEach((option, index) => {
     option.setAttribute("aria-selected", String(index === scentSelect.selectedIndex));
   });

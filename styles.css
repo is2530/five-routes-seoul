@@ -130,7 +130,7 @@ summary:focus-visible {
   justify-self: center;
   font-family: "Noto Sans KR", Arial, "Apple SD Gothic Neo", sans-serif;
   font-size: 18px;
-  font-weight: 400;
+  font-weight: 700;
   letter-spacing: 0.015em;
   line-height: 1;
   text-align: center;
@@ -143,7 +143,7 @@ summary:focus-visible {
   margin-left: 0;
   color: var(--text);
   font-size: 25px;
-  font-weight: 400;
+  font-weight: 700;
   letter-spacing: 0.045em;
   line-height: 0.9;
 }
@@ -168,6 +168,7 @@ summary:focus-visible {
   gap: 10px;
   color: var(--muted);
   font-size: 10px;
+  font-weight: 600;
 }
 
 .breadcrumb span:last-child {
@@ -260,6 +261,7 @@ summary:focus-visible {
   margin: 0 0 10px;
   color: var(--muted);
   font-size: 9px;
+  font-weight: 600;
   letter-spacing: 0.16em;
 }
 
@@ -267,7 +269,7 @@ summary:focus-visible {
   margin: 0;
   font-family: "Noto Sans KR", Arial, "Apple SD Gothic Neo", sans-serif;
   font-size: clamp(35px, 3.8vw, 50px);
-  font-weight: 400;
+  font-weight: 600;
   letter-spacing: -0.035em;
   line-height: 1.18;
   text-wrap: balance;
@@ -385,6 +387,15 @@ summary:focus-visible {
   font-size: 12px;
   cursor: pointer;
   transition: background-color 150ms ease;
+}
+
+.scent-option:not(:first-child) {
+  font-weight: 600;
+}
+
+#scent-picker-value[lang="en"],
+.english-text {
+  font-weight: 600;
 }
 
 .scent-option::before {
@@ -685,7 +696,7 @@ summary:focus-visible {
   color: var(--accent);
   font-family: "Noto Sans KR", Arial, "Apple SD Gothic Neo", sans-serif;
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.07em;
 }
 
@@ -705,6 +716,7 @@ summary:focus-visible {
 .fragrance-notes span {
   display: block;
   margin-bottom: 4px;
+  font-weight: 600;
   color: var(--muted);
   font-size: 8px;
   letter-spacing: 0.14em;
@@ -811,6 +823,7 @@ summary:focus-visible {
 .footer-content small {
   color: var(--muted);
   font-size: 9px;
+  font-weight: 600;
 }
 
 @media (max-width: 920px) {
