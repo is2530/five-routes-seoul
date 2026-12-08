@@ -127,7 +127,7 @@ summary:focus-visible {
   height: 100%;
   display: block;
   object-fit: cover;
-  object-position: center 70%;
+  object-position: center 52%;
   filter: saturate(0.78) contrast(1.06);
 }
 
