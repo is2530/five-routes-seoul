@@ -511,7 +511,7 @@ summary:focus-visible {
 .story-smoke {
   position: absolute;
   z-index: 0;
-  width: clamp(360px, 46vw, 700px);
+  width: clamp(320px, 30vw, 460px);
   aspect-ratio: 315 / 360;
   pointer-events: none;
   user-select: none;
@@ -523,7 +523,7 @@ summary:focus-visible {
   z-index: -1;
   background: url("assets/bonsu-smoke-transparent.png") center 48% / 100% 100% no-repeat;
   content: "";
-  opacity: 0.9;
+  opacity: 0.72;
   -webkit-mask-image: radial-gradient(ellipse at center, #000 18%, rgb(0 0 0 / 88%) 42%, rgb(0 0 0 / 38%) 60%, transparent 75%);
   mask-image: radial-gradient(ellipse at center, #000 18%, rgb(0 0 0 / 88%) 42%, rgb(0 0 0 / 38%) 60%, transparent 75%);
 }
@@ -921,15 +921,15 @@ summary:focus-visible {
   }
 
   .story-smoke {
-    width: clamp(280px, 78vw, 420px);
+    width: clamp(240px, 64vw, 340px);
   }
 
   .story-smoke-left {
-    left: -64px;
+    left: -48px;
   }
 
   .story-smoke-right {
-    right: -64px;
+    right: -48px;
   }
 
   .story-body {
