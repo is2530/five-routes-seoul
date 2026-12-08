@@ -280,7 +280,7 @@ summary:focus-visible {
 .purchase-panel h1 {
   margin: 0;
   font-family: "Noto Sans KR", Arial, "Apple SD Gothic Neo", sans-serif;
-  font-size: clamp(35px, 3.8vw, 50px);
+  font-size: clamp(26px, 2.6vw, 35px);
   font-weight: 600;
   letter-spacing: -0.035em;
   line-height: 1.18;
@@ -953,7 +953,7 @@ summary:focus-visible {
   }
 
   .purchase-panel h1 {
-    font-size: 39px;
+    font-size: 28px;
   }
 
   .story-section {
