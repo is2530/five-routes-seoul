@@ -118,21 +118,41 @@
           </div>
 
           <div class="option-field">
-            <label for="scent-option">향 선택</label>
-            <select id="scent-option">
+            <span class="option-label" id="scent-label">향 선택</span>
+            <button
+              class="scent-picker"
+              id="scent-picker"
+              type="button"
+              role="combobox"
+              aria-labelledby="scent-label scent-picker-value"
+              aria-haspopup="listbox"
+              aria-expanded="false"
+              aria-controls="scent-options"
+            >
+              <span id="scent-picker-value">향을 선택해 주세요</span>
+            </button>
+            <ul class="scent-options" id="scent-options" role="listbox" aria-labelledby="scent-label" hidden>
+              <li id="scent-option-0" class="scent-option" role="option" aria-selected="true" data-index="0">향을 선택해 주세요</li>
+              <li id="scent-option-1" class="scent-option" role="option" aria-selected="false" data-index="1">01 FROST PINE</li>
+              <li id="scent-option-2" class="scent-option" role="option" aria-selected="false" data-index="2">02 VERDANT</li>
+              <li id="scent-option-3" class="scent-option" role="option" aria-selected="false" data-index="3">03 SPICED ROOT</li>
+              <li id="scent-option-4" class="scent-option" role="option" aria-selected="false" data-index="4">04 SALT VEIL</li>
+              <li id="scent-option-5" class="scent-option" role="option" aria-selected="false" data-index="5">05 CITRON BLOOM</li>
+            </ul>
+            <select id="scent-option" aria-hidden="true" tabindex="-1" hidden>
               <option value="">향을 선택해 주세요</option>
-              <option value="frost-pine">FROST PINE</option>
-              <option value="verdant">VERDANT</option>
-              <option value="spiced-root">SPICED ROOT</option>
-              <option value="salt-veil">SALT VEIL</option>
-              <option value="citron-bloom">CITRON BLOOM</option>
+              <option value="frost-pine">01 FROST PINE</option>
+              <option value="verdant">02 VERDANT</option>
+              <option value="spiced-root">03 SPICED ROOT</option>
+              <option value="salt-veil">04 SALT VEIL</option>
+              <option value="citron-bloom">05 CITRON BLOOM</option>
             </select>
             <p class="selected-scent" aria-live="polite"></p>
           </div>
 
           <div class="purchase-actions">
             <button class="button button-outline" type="button" disabled>장바구니</button>
-            <a class="button button-primary" href="#scent-option">바로구매</a>
+            <a class="button button-primary" href="#scent-picker">바로구매</a>
           </div>
 
           <div class="info-links">
