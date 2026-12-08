@@ -93,7 +93,7 @@ summary:focus-visible {
 
 .header-landscape {
   position: relative;
-  width: min(100%, 520px);
+  width: min(100%, 260px);
   height: 60px;
   overflow: hidden;
   -webkit-mask-image: linear-gradient(to bottom, transparent, #000 25%, #000 75%, transparent);
