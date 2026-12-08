@@ -508,7 +508,45 @@ summary:focus-visible {
   border-block: 1px solid var(--line);
 }
 
+.story-smoke {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+.story-smoke::before {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: -1;
+  width: clamp(220px, 30vw, 420px);
+  height: clamp(210px, 28vw, 360px);
+  background: url("assets/bonsu-smoke-transparent.png") center 48% / 100% 100% no-repeat;
+  content: "";
+  opacity: 0.9;
+  transform: translate(-50%, -50%);
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 18%, rgb(0 0 0 / 88%) 42%, rgb(0 0 0 / 38%) 60%, transparent 75%);
+  mask-image: radial-gradient(ellipse at center, #000 18%, rgb(0 0 0 / 88%) 42%, rgb(0 0 0 / 38%) 60%, transparent 75%);
+}
+
+.story-smoke-right::before {
+  transform: translate(-50%, -50%) scaleX(-1);
+}
+
+.story-smoke-left {
+  top: 12%;
+  left: clamp(20px, 3vw, 42px);
+}
+
+.story-smoke-right {
+  right: clamp(20px, 3vw, 42px);
+  bottom: 12%;
+}
+
 .story-copy {
+  position: relative;
+  z-index: 1;
   max-width: 1040px;
   text-align: center;
   word-break: keep-all;
@@ -880,6 +918,16 @@ summary:focus-visible {
 
   .story-section {
     padding: 78px 0;
+  }
+
+  .story-smoke-left {
+    top: 8%;
+    left: 16px;
+  }
+
+  .story-smoke-right {
+    right: 16px;
+    bottom: 8%;
   }
 
   .story-body {
